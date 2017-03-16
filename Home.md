@@ -18,3 +18,6 @@ The below is the login page, where email id and password is mandatory. If both t
 ![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/1.PNG)
 
 
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/2.PNG)
+
+
