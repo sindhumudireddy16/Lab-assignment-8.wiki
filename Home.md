@@ -37,7 +37,21 @@ Once the user successfully logs in, the below menu page will be displayed on hom
 
 ![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/lab%208%205.PNG)
 
+In the settings page once the user selects address and clicks on 'Get your exact Location', then in Google maps the exact Location of the entered address will be displayed as shown below (coradova-plugin-googlemaps). The user can also delete the Address that is selected in Settings page.
+
 ![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/lab8%203.PNG)
+
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/Geolocation.png)
+
+
+
+**Testing and Performance Check**
+
+The webpages are tested in YSLOW. YSlow analyzes web pages and why they're slow based on Yahoo!'s rules for high performance web sites. The grades for individual rules are computed differently depending on the rule.
+
+The below are the screen shots for the application.
+
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/yslow%20(2).PNG)
 
 
 
