@@ -26,3 +26,15 @@ The below is the registration page from where new users are logged in with Name,
 ![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/firebase.PNG)
 
 
+Once the user successfully logs in, the below menu page will be displayed on home page. All the food items and its respective prices are stored in **Firebase**. When ever items manipulation is done in Firebase and when user logs in the updated prices and items will be displayed in menu. In the menu initially the cart will be '0' when user selects items the the count will be increased. In the below image the items selected is **'3'**. 
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/Menu.png)
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/addtoCart.png)
+
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/myCartTotal.png)
+
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/lab%208%205.PNG)
+
+![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/lab8%203.PNG)
+
+
+
