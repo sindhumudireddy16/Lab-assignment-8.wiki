@@ -17,6 +17,8 @@ The below is the login page, where email id and password is mandatory. If both t
 
 ![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/1.PNG)
 
+The below is the registration page from where new users are logged in with Name,Email,Password and Mobile. The newly registered details are stored in **Firebase** if all the mandatory details are entered.
+
 
 ![](https://github.com/sindhumudireddy16/Lab-assignment-8/blob/master/Documentation/lab%208/2.PNG)
 
